@@ -163,11 +163,6 @@ Acompanhe o desenvolvimento do sistema nos vídeos abaixo:
 - [Desafio Niuco - Pt. 2](https://www.youtube.com/watch?v=nFcqDwDOTDM&t=752s)
 - [Desafio Niuco - Pt. 3](https://www.youtube.com/watch?v=Te-oG943iQ8&t=4s)
 
-## Agradecimentos
-
-Agradeço à **Niuco** pela oportunidade de participar deste desafio técnico! Foi incrível desenvolver esta solução com boas práticas e automação. 
-
-Gostaria de contribuir com a equipe da Niuco com minha dedicação, conhecimento, curiosidade e compromisso. Tenho plena consciência de que ainda há muito a aprender, mas estou determinado a evoluir rapidamente e entregar resultados que não apenas atendam, mas acima de tudo superem as expectativas. Sou estudioso, resiliente e apaixonado por resolver desafios, e acredito que posso agregar valor ao time enquanto cresço junto com a empresa. Agradeço sinceramente pela oportunidade de participar deste processo.
 
 Rafael Matheus de Oliveira
 rafi.matheus.oliveira@gmail.com
